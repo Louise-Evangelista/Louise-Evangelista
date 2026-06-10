@@ -8,7 +8,7 @@ I believe data can tell powerful stories — and I'm here to learn how to tell t
 ## 🚀 My Journey
 
 - 🌱 Currently studying **Data Fundamentals** at Cisco Networking Academy
-- 📍 Based in France | 🌍 **
+- 📍 Based in France | 🌍 
 - 🎯 Goal: Land my first junior Data Analyst role
 
 ---
